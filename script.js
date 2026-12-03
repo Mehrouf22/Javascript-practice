@@ -520,36 +520,50 @@
 // }
 // console.log(`your bill will be ${bill}`)
 
+
 // 8. Create a username generator using first name and birth year.
 
-// 9. Check whether a string starts with a specific letter.
-// 10. Count the total characters in a sentence excluding spaces.
 
+// let FirstName=prompt("Enter the FirstName");
+// let DOB=Number(prompt("Enter date of birth"));
+// let username=(FirstName+DOB);
+// console.log(username.toLowerCase());
+
+// 9. Check whether a string starts with a specific letter.
+// let test="Manu is Anyas love"
+// console.log(test.startsWith("Manu"))
+
+
+// 10. Count the total characters in a sentence excluding spaces.
+// let a="Hey, how are you all doing"
+// let b=a.replaceAll(" ","");
+// console.log(b,length);
 // ---
 
 
-// let Distance=Number(prompt("Enter the mk travelled"));
-// const rate1=15
-// const rate2=12
-// const rate3=10
-// let bill;
-// if(Distance<=5){
-//     bill=Distance*rate1;
-// }else if(Distance<=15){
-//     bill=Distance*rate1+(Distance-5)*rate2;
-// }
-// console.log(`total bill is ${bill}`)
+// ## Logical Thinking Questions
 
-// let Weight=Number(prompt("Enter the weight"));
-// const price1=40;
-// const price2=30;
-// const price3=20;
-// let bill;
-// if(Weight<=3){
-//     bill=Weight*price1;
-// }else if(Weight<=7){
-//     bill=Weight*price1+(Weight-3)*price2
+// 1. Take two numbers and print which one is greater.
+// let a=Number(prompt("Enter the number"));
+// let b=Number(prompt("Enter the number"));
+// console.log(Math.max(a,b));
+// 2. Check whether a number lies between 10 and 50.
+// let a=Number(prompt("Enter a number"));
+// if(a>=10 && a<=50){
+// console.log("Yes the Number lies between 10 and 50")
 // }else{
-//     bill=
+//     console.log("NO it doesnt lie between 10 and 50")
 // }
-// console.log(`the total amount is ${bill}`)
+// 3. Check whether a password length is greater than 8.
+
+// 4. Check if a person can drive:
+// - age > 18
+// - has license = true
+// 1. Check whether a number is divisible by 2, 3, or both.
+// 2. Print `"Good Morning"`, `"Good Afternoon"`, or `"Good Evening"` based on time.
+// 3. Find whether a number is a multiple of 10.
+// 4. Create a simple discount calculator.
+// 5. Check whether a product is in stock.
+// 6. Calculate final bill after GST.
+
+// ---
