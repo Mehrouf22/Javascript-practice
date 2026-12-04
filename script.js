@@ -556,14 +556,80 @@
 // }
 // 3. Check whether a password length is greater than 8.
 
+// let password=prompt("Enter the password");
+// if(password.length>8){
+// console.log("The password length is greater than 8")
+// }else{
+//     console.log("The passwords length is not above 8")
+// }
+
+
 // 4. Check if a person can drive:
 // - age > 18
 // - has license = true
-// 1. Check whether a number is divisible by 2, 3, or both.
+
+// let age=Number(prompt("Enter your age"));
+// let license=confirm("Do you have a license");
+// if(age>18 && license){
+//     console.log("Eligile to drive")
+// }else{
+//     console.log("Not Eligible to drive")
+// }
+
+
+// // 1. Check whether a number is divisible by 2, 3, or both.
+// let a=Number(prompt("Enter a number"));
+// if(a%2===0 && a%3===0){
+// console.log("a is divisible by both 2 and 3")
+// }else if(a%2===0 && a%3!==0){
+// console.log("a is divisible by 2 but not 3")
+// }else if(a%2!==0 && a%3===0){
+// console.log("a is not divisible by 2 but is with 3")
+// }else{
+//     console.log("a is not divisible to both 2 and 3")
+// }
 // 2. Print `"Good Morning"`, `"Good Afternoon"`, or `"Good Evening"` based on time.
+// let time=Number(prompt("Enter the time"));
+// if(time>=5 && time<=11){
+// console.log("Good morning")
+// }else if(time>=12 && time<=16){
+// console.log("Good afternoon")
+// }else if(time>=17 && time<=23){
+// console.log("Good evening")
+// }else{
+//     console.log("Invalid number")
+// }
 // 3. Find whether a number is a multiple of 10.
+// let a=Number(prompt("Enter the number"));
+// if(a%10===0){
+// console.log("a is a multiple of 10")
+// }else{
+//     console.log("a is not the multiple of 10")
+// }
+
 // 4. Create a simple discount calculator.
+
+// let price = Number(prompt("Enter the original price"));
+// let discount = Number(prompt("Enter the discount percentage"));
+// let discountamount=(price*discount)/100;
+// let finalprice=(price-discountamount);
+// console.log(`the final price will be ${finalprice}`)
+
+
 // 5. Check whether a product is in stock.
-// 6. Calculate final bill after GST.
+// let stock=true;
+// if(stock){
+//     console.log("Available")
+// }else{
+//     console.log("Not available")
+// }
+
+
+// // 6. Calculate final bill after GST.
+// let price=Number(prompt("Enter the price"))
+// let gst=Number(prompt("Enter the Gst"))
+// let finalprice=(price*gst)/100;
+// let fprice=price+gst;
+// console.log(`Final price inlcuded gst is ${fprice}`)
 
 // ---
